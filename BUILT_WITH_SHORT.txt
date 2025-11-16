@@ -1,0 +1,2 @@
+Python, Flask, OpenAI GPT-4o Mini, Google Gemini 2.0 Flash, ChromaDB, Sentence Transformers, PostgreSQL, Redis, SQLAlchemy, Twilio WhatsApp API, LangChain, deep-translator, langdetect, Docker, Sentry, pytest
+

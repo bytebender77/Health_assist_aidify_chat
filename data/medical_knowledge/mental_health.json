@@ -1,0 +1,147 @@
+{
+    "crisis_hotlines": {
+      "international": [
+        {
+          "name": "International Association for Suicide Prevention",
+          "website": "https://www.iasp.info/resources/Crisis_Centres/"
+        }
+      ],
+      "by_country": {
+        "us": {
+          "name": "988 Suicide & Crisis Lifeline",
+          "number": "988",
+          "text": "Text 988",
+          "hours": "24/7"
+        },
+        "uk": {
+          "name": "Samaritans",
+          "number": "116 123",
+          "hours": "24/7"
+        },
+        "india": {
+          "name": "AASRA",
+          "number": "91-9820466726",
+          "hours": "24/7"
+        },
+        "australia": {
+          "name": "Lifeline",
+          "number": "13 11 14",
+          "hours": "24/7"
+        },
+        "canada": {
+          "name": "Talk Suicide Canada",
+          "number": "1-833-456-4566",
+          "hours": "24/7"
+        }
+      }
+    },
+    "coping_strategies": [
+      {
+        "category": "Immediate Calm",
+        "techniques": [
+          {
+            "name": "5-4-3-2-1 Grounding",
+            "description": "Name 5 things you see, 4 you can touch, 3 you hear, 2 you smell, 1 you taste",
+            "when_to_use": "Anxiety, panic, overwhelm"
+          },
+          {
+            "name": "Box Breathing",
+            "steps": [
+              "Breathe in for 4 seconds",
+              "Hold for 4 seconds",
+              "Breathe out for 4 seconds",
+              "Hold for 4 seconds",
+              "Repeat 4-5 times"
+            ],
+            "when_to_use": "Stress, anxiety, anger"
+          },
+          {
+            "name": "Cold Water",
+            "description": "Splash cold water on face or hold ice cube - activates calming response",
+            "when_to_use": "Intense emotions, panic"
+          }
+        ]
+      },
+      {
+        "category": "Daily Practices",
+        "techniques": [
+          {
+            "name": "Regular Sleep Schedule",
+            "description": "Go to bed and wake up at same time daily. 7-9 hours for adults.",
+            "benefit": "Improves mood, energy, and mental clarity"
+          },
+          {
+            "name": "Physical Movement",
+            "description": "20-30 minutes daily - walking, dancing, yoga, anything you enjoy",
+            "benefit": "Releases endorphins, reduces stress hormones"
+          },
+          {
+            "name": "Social Connection",
+            "description": "Talk to one person daily - friend, family, neighbor",
+            "benefit": "Reduces isolation, provides support"
+          },
+          {
+            "name": "Limit News/Social Media",
+            "description": "Set specific times, avoid before bed",
+            "benefit": "Reduces anxiety and information overload"
+          }
+        ]
+      },
+      {
+        "category": "When Feeling Down",
+        "techniques": [
+          {
+            "name": "Behavioral Activation",
+            "description": "Do one small thing you used to enjoy, even if you don't feel like it",
+            "examples": ["Listen to music", "Water a plant", "Make favorite tea", "Call a friend"]
+          },
+          {
+            "name": "Opposite Action",
+            "description": "When you want to isolate → reach out. When you want to stay in bed → get up and move.",
+            "benefit": "Breaks negative cycles"
+          },
+          {
+            "name": "Gratitude Practice",
+            "description": "Write 3 small things you're grateful for each day",
+            "benefit": "Shifts focus, improves mood over time"
+          }
+        ]
+      }
+    ],
+    "when_to_seek_professional_help": [
+      "Thoughts of suicide or self-harm",
+      "Feelings interfering with daily life for 2+ weeks",
+      "Substance use to cope",
+      "Unable to care for yourself or others",
+      "Hearing voices or seeing things others don't",
+      "Extreme mood swings",
+      "Persistent hopelessness"
+    ],
+    "resources": [
+      {
+        "type": "Free Online Therapy",
+        "resource": "7 Cups",
+        "description": "Free emotional support via chat",
+        "url": "https://www.7cups.com"
+      },
+      {
+        "type": "Self-Help",
+        "resource": "MindShift App",
+        "description": "Free app for anxiety management",
+        "platforms": ["iOS", "Android"]
+      },
+      {
+        "type": "Educational",
+        "resource": "WHO Mental Health Resources",
+        "url": "https://www.who.int/health-topics/mental-health"
+      }
+    ],
+    "validation_phrases": [
+      "What you're feeling is valid and real.",
+      "It's okay to not be okay. You're not alone in this.",
+      "Reaching out takes courage. I'm here to support you.",
+      "Your feelings matter, and so do you.",
+      "It's brave to acknowledge what you're going through.",
+      "Healing isn't linear. Be patient with yourself."
+    ]
+  }

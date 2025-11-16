@@ -1,0 +1,170 @@
+{
+    "common_conditions": [
+      {
+        "id": "fever",
+        "name": "Fever",
+        "symptoms": ["high temperature", "sweating", "chills", "headache", "body aches"],
+        "home_care": [
+          "Rest and drink plenty of fluids",
+          "Take paracetamol (acetaminophen) if needed",
+          "Sponge with lukewarm water if temperature is very high",
+          "Wear light clothing",
+          "Monitor temperature every 4 hours"
+        ],
+        "warning_signs": [
+          "Temperature above 103°F (39.4°C)",
+          "Fever lasting more than 3 days",
+          "Difficulty breathing",
+          "Severe headache or stiff neck",
+          "Confusion or unusual behavior",
+          "Persistent vomiting"
+        ],
+        "when_to_seek_care": "immediate",
+        "prevention": [
+          "Wash hands frequently",
+          "Avoid close contact with sick people",
+          "Get vaccinated as recommended"
+        ],
+        "source": "WHO Guidelines on Fever Management 2023"
+      },
+      {
+        "id": "diarrhea",
+        "name": "Diarrhea",
+        "symptoms": ["loose watery stools", "abdominal cramps", "nausea", "dehydration"],
+        "home_care": [
+          "Drink ORS (oral rehydration solution) or clean water frequently",
+          "Continue eating light foods (rice, bananas, toast)",
+          "Avoid dairy, fatty, and spicy foods",
+          "Wash hands thoroughly after bathroom use"
+        ],
+        "warning_signs": [
+          "Blood in stool",
+          "Severe dehydration (dry mouth, no urination, dizziness)",
+          "High fever above 102°F (38.9°C)",
+          "Diarrhea lasting more than 3 days",
+          "Severe abdominal pain"
+        ],
+        "when_to_seek_care": "if warning signs present",
+        "prevention": [
+          "Wash hands before eating and after toilet",
+          "Drink clean/boiled water",
+          "Cook food thoroughly",
+          "Practice good food hygiene"
+        ],
+        "source": "WHO Diarrhea Treatment Guidelines"
+      },
+      {
+        "id": "respiratory_infection",
+        "name": "Common Cold / Upper Respiratory Infection",
+        "symptoms": ["runny nose", "sore throat", "cough", "congestion", "mild fever"],
+        "home_care": [
+          "Rest and drink warm fluids",
+          "Gargle with warm salt water for sore throat",
+          "Use steam inhalation to relieve congestion",
+          "Take paracetamol for fever/pain if needed",
+          "Avoid smoking and secondhand smoke"
+        ],
+        "warning_signs": [
+          "Difficulty breathing or shortness of breath",
+          "Chest pain",
+          "High fever above 103°F (39.4°C)",
+          "Symptoms lasting more than 10 days",
+          "Worsening symptoms after initial improvement"
+        ],
+        "when_to_seek_care": "if warning signs present",
+        "prevention": [
+          "Wash hands frequently",
+          "Avoid touching face",
+          "Cover mouth when coughing/sneezing",
+          "Avoid close contact with sick people"
+        ],
+        "source": "WHO Acute Respiratory Infection Guidelines"
+      },
+      {
+        "id": "headache",
+        "name": "Headache",
+        "symptoms": ["head pain", "pressure", "throbbing", "sensitivity to light"],
+        "home_care": [
+          "Rest in a quiet, dark room",
+          "Apply cold compress to forehead",
+          "Stay hydrated",
+          "Take paracetamol or ibuprofen if needed",
+          "Practice relaxation techniques"
+        ],
+        "warning_signs": [
+          "Sudden severe headache (worst of your life)",
+          "Headache with fever, stiff neck, confusion",
+          "Headache after head injury",
+          "Vision changes or weakness",
+          "Headache that worsens over time"
+        ],
+        "when_to_seek_care": "immediate if warning signs",
+        "prevention": [
+          "Stay hydrated",
+          "Get adequate sleep",
+          "Manage stress",
+          "Avoid trigger foods",
+          "Maintain regular meal times"
+        ],
+        "source": "WHO Pain Management Guidelines"
+      },
+      {
+        "id": "skin_rash",
+        "name": "Common Skin Rashes",
+        "symptoms": ["red patches", "itching", "bumps", "dry skin"],
+        "home_care": [
+          "Keep area clean and dry",
+          "Avoid scratching",
+          "Apply cool compress for itching",
+          "Use gentle, unscented soap",
+          "Moisturize with hypoallergenic lotion"
+        ],
+        "warning_signs": [
+          "Rash with fever",
+          "Severe pain or swelling",
+          "Signs of infection (pus, warmth, spreading redness)",
+          "Difficulty breathing (possible allergic reaction)",
+          "Rash that spreads rapidly"
+        ],
+        "when_to_seek_care": "if warning signs or no improvement in 3 days",
+        "prevention": [
+          "Avoid known irritants",
+          "Use hypoallergenic products",
+          "Wear loose, breathable clothing",
+          "Practice good hygiene"
+        ],
+        "source": "WHO Dermatology Guidelines"
+      }
+    ],
+    "preventive_care": [
+      {
+        "category": "Nutrition",
+        "recommendations": [
+          "Eat variety of fruits and vegetables daily",
+          "Include whole grains and legumes",
+          "Limit salt, sugar, and saturated fats",
+          "Ensure adequate protein intake",
+          "Drink 6-8 glasses of clean water daily"
+        ]
+      },
+      {
+        "category": "Physical Activity",
+        "recommendations": [
+          "Adults: 150 minutes moderate exercise per week",
+          "Children: 60 minutes active play daily",
+          "Include strength training 2x per week",
+          "Reduce sedentary time"
+        ]
+      },
+      {
+        "category": "Hygiene",
+        "recommendations": [
+          "Wash hands with soap frequently",
+          "Brush teeth twice daily",
+          "Bathe regularly",
+          "Keep nails trimmed and clean",
+          "Wash fruits and vegetables before eating"
+        ]
+      }
+    ]
+  }

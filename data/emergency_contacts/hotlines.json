@@ -1,0 +1,56 @@
+{
+    "emergency_services": {
+      "universal": {
+        "number": "112",
+        "note": "Works in most countries, even without SIM card"
+      },
+      "by_country": {
+        "india": {
+          "ambulance": "108",
+          "emergency": "112",
+          "women_helpline": "1091",
+          "child_helpline": "1098"
+        },
+        "us": {
+          "emergency": "911",
+          "poison_control": "1-800-222-1222"
+        },
+        "uk": {
+          "emergency": "999",
+          "non_emergency_medical": "111"
+        },
+        "australia": {
+          "emergency": "000",
+          "health_direct": "1800 022 222"
+        },
+        "canada": {
+          "emergency": "911",
+          "health_link": "811"
+        }
+      }
+    },
+    "mental_health_crisis": {
+      "india": [
+        {"name": "AASRA", "number": "91-9820466726", "hours": "24/7"},
+        {"name": "Vandrevala Foundation", "number": "1860-2662-345", "hours": "24/7"},
+        {"name": "iCall", "number": "022-25521111", "hours": "Mon-Sat 8am-10pm"}
+      ],
+      "us": [
+        {"name": "988 Suicide & Crisis Lifeline", "number": "988", "text": "988", "hours": "24/7"}
+      ],
+      "uk": [
+        {"name": "Samaritans", "number": "116 123", "hours": "24/7"}
+      ],
+      "australia": [
+        {"name": "Lifeline", "number": "13 11 14", "hours": "24/7"},
+        {"name": "Beyond Blue", "number": "1300 22 4636", "hours": "24/7"}
+      ],
+      "canada": [
+        {"name": "Talk Suicide Canada", "number": "1-833-456-4566", "hours": "24/7"}
+      ],
+      "international": {
+        "resource": "IASP Crisis Centers",
+        "url": "https://www.iasp.info/resources/Crisis_Centres/"
+      }
+    }
+  }

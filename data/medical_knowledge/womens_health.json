@@ -1,0 +1,192 @@
+{
+    "topics": [
+      {
+        "id": "menstrual_health",
+        "name": "Menstrual Health & Hygiene",
+        "normal_cycle": {
+          "length": "21-35 days (average 28)",
+          "period_duration": "2-7 days",
+          "flow": "20-80ml total (2-6 pads/tampons per day)"
+        },
+        "hygiene_practices": [
+          "Change pad/tampon every 4-6 hours",
+          "Wash hands before and after changing",
+          "Wash genital area with water (avoid harsh soaps)",
+          "Wear clean, breathable cotton underwear",
+          "Dispose of pads properly (wrap and bin)"
+        ],
+        "pain_management": [
+          "Apply heat (hot water bottle) to lower abdomen",
+          "Gentle exercise (walking, yoga)",
+          "Adequate rest and hydration",
+          "Ibuprofen or paracetamol for pain",
+          "Avoid caffeine and salty foods"
+        ],
+        "when_to_see_doctor": [
+          "Periods suddenly stop for 3+ months (and not pregnant)",
+          "Bleeding between periods",
+          "Very heavy bleeding (soaking pad every 1-2 hours)",
+          "Severe pain that interferes with daily life",
+          "Periods lasting more than 7 days",
+          "Irregular cycles after first 2 years of menstruation"
+        ]
+      },
+      {
+        "id": "pregnancy_care",
+        "name": "Pregnancy Care & Nutrition",
+        "prenatal_care": {
+          "first_visit": "As soon as pregnancy confirmed (6-8 weeks)",
+          "schedule": "Monthly until 28 weeks, then every 2 weeks, then weekly from 36 weeks",
+          "importance": "Monitors mother and baby health, prevents complications"
+        },
+        "nutrition": [
+          "Eat variety of foods - fruits, vegetables, whole grains, proteins",
+          "Take prenatal vitamins with folic acid daily",
+          "Eat iron-rich foods (spinach, lentils, meat)",
+          "Stay hydrated - 8-10 glasses water daily",
+          "Small, frequent meals if nausea",
+          "Foods to avoid: raw meat, unpasteurized dairy, certain fish (high mercury)"
+        ],
+        "warning_signs": [
+          "🚨 Vaginal bleeding - Call doctor immediately",
+          "🚨 Severe abdominal pain - Emergency care",
+          "🚨 Sudden swelling of face/hands - Seek care",
+          "🚨 Severe headache with vision changes - Emergency",
+          "🚨 Fluid leaking from vagina - Call doctor",
+          "🚨 No fetal movement for 24 hours (after 28 weeks) - Call immediately",
+          "🚨 Fever above 100.4°F (38°C) - Call doctor",
+          "🚨 Persistent vomiting - Seek care"
+        ],
+        "lifestyle": {
+          "do": [
+            "Gentle exercise (walking, prenatal yoga)",
+            "Get adequate rest (8-10 hours sleep)",
+            "Attend all prenatal appointments",
+            "Take prescribed supplements"
+          ],
+          "avoid": [
+            "Smoking and alcohol",
+            "Unprescribed medications",
+            "Hot tubs/saunas",
+            "Heavy lifting",
+            "Certain foods (raw/undercooked)"
+          ]
+        }
+      },
+      {
+        "id": "postpartum_care",
+        "name": "Postpartum Care",
+        "physical_recovery": [
+          "Rest as much as possible - sleep when baby sleeps",
+          "Eat nutritious meals, stay hydrated",
+          "Gentle walking when ready (wait 6 weeks for intense exercise)",
+          "Perineal care: warm water rinses, change pads frequently",
+          "Breast care: proper latch, clean nipples, treat soreness"
+        ],
+        "mental_health": {
+          "baby_blues": {
+            "symptoms": ["Mood swings", "Crying", "Anxiety", "Difficulty sleeping"],
+            "duration": "First 2 weeks postpartum",
+            "care": "Normal - rest, support, talk about feelings"
+          },
+          "postpartum_depression": {
+            "symptoms": [
+              "Persistent sadness or hopelessness",
+              "Loss of interest in baby",
+              "Thoughts of harming self or baby",
+              "Severe anxiety or panic",
+              "Difficulty bonding with baby"
+            ],
+            "action": "🚨 Seek professional help immediately - this is medical condition, not weakness",
+            "treatment": "Therapy and/or medication - very effective"
+          }
+        },
+        "warning_signs": [
+          "🚨 Heavy bleeding (soaking pad in 1 hour)",
+          "🚨 Large blood clots",
+          "🚨 Fever above 100.4°F (38°C)",
+          "🚨 Severe abdominal pain",
+          "🚨 Foul-smelling vaginal discharge",
+          "🚨 Swollen, red, painful breast area",
+          "🚨 Thoughts of harming self or baby"
+        ]
+      },
+      {
+        "id": "breast_health",
+        "name": "Breast Health",
+        "self_exam": {
+          "when": "Monthly, 1 week after period ends",
+          "how": [
+            "Look in mirror - check for changes in size, shape, skin",
+            "Raise arms - look for changes",
+            "Lie down - use pads of fingers to feel all breast tissue",
+            "Use circular motion, varying pressure",
+            "Check armpits too"
+          ],
+          "what_to_look_for": [
+            "New lump or thickening",
+            "Nipple discharge (especially bloody)",
+            "Skin dimpling or puckering",
+            "Nipple retraction",
+            "Redness or scaliness"
+          ]
+        },
+        "when_to_see_doctor": [
+          "Any new lump",
+          "Nipple discharge",
+          "Skin changes",
+          "Persistent breast pain",
+          "Changes noticed during self-exam"
+        ],
+        "screening": {
+          "mammogram": "Recommended starting age 40-50 (varies by country), every 1-2 years",
+          "clinical_exam": "Every 1-3 years starting age 20"
+        }
+      },
+      {
+        "id": "reproductive_health",
+        "name": "General Reproductive Health",
+        "sti_prevention": [
+          "Use condoms consistently and correctly",
+          "Get regular STI screening if sexually active",
+          "Limit number of sexual partners",
+          "Get vaccinated (HPV vaccine)",
+          "Communication with partner about testing"
+        ],
+        "vaginal_health": {
+          "normal": "Clear/white discharge, mild odor",
+          "hygiene": [
+            "Wash external area with warm water",
+            "Avoid douching (disrupts healthy bacteria)",
+            "Wear cotton underwear",
+            "Wipe front to back",
+            "Change out of wet/sweaty clothes promptly"
+          ],
+          "see_doctor_if": [
+            "Unusual discharge (gray, green, or cottage cheese-like)",
+            "Strong fishy or foul odor",
+            "Itching or burning",
+            "Pain during urination or sex",
+            "Bleeding between periods"
+          ]
+        },
+        "contraception_overview": {
+          "note": "Consult healthcare provider to choose best method for you",
+          "options": [
+            "Barrier methods (condoms, diaphragm)",
+            "Hormonal (pills, patch, injection, implant, IUD)",
+            "Non-hormonal IUD",
+            "Natural family planning (requires training)",
+            "Emergency contraception (within 72-120 hours)"
+          ]
+        }
+      }
+    ],
+    "general_tips": [
+      "Annual gynecological check-ups are important",
+      "Never self-medicate for vaginal infections - see doctor",
+      "It's okay to ask questions - your health matters",
+      "Many reproductive health concerns are treatable",
+      "Seek care from qualified healthcare providers"
+    ]
+  }

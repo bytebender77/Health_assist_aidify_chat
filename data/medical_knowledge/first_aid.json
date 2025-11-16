@@ -1,0 +1,158 @@
+{
+    "emergencies": [
+      {
+        "id": "cpr",
+        "name": "CPR (Cardiopulmonary Resuscitation)",
+        "when_to_use": "Person is unconscious and not breathing normally",
+        "steps": [
+          "1️⃣ CHECK SAFETY: Ensure area is safe for you and victim",
+          "2️⃣ CHECK RESPONSIVENESS: Tap shoulder and shout 'Are you OK?'",
+          "3️⃣ CALL FOR HELP: Call emergency services immediately (or have someone else call)",
+          "4️⃣ POSITION: Lay person flat on firm surface",
+          "5️⃣ HAND PLACEMENT: Center of chest, between nipples",
+          "6️⃣ COMPRESSIONS: Push hard and fast - 2 inches deep",
+          "7️⃣ RATE: 100-120 compressions per minute (like 'Stayin' Alive' song)",
+          "8️⃣ CONTINUE: Don't stop until help arrives or person breathes",
+          "⚠️ For trained rescuers: 30 compressions, then 2 rescue breaths"
+        ],
+        "do_not": [
+          "Don't stop compressions unless person shows signs of life",
+          "Don't be afraid to push hard - broken ribs heal",
+          "Don't waste time checking for pulse if not trained"
+        ],
+        "additional_notes": "Even hands-only CPR saves lives. Keep going until help arrives."
+      },
+      {
+        "id": "choking",
+        "name": "Choking (Heimlich Maneuver)",
+        "when_to_use": "Person cannot breathe, speak, or cough",
+        "steps": [
+          "1️⃣ ASK: 'Are you choking?' If they nod and can't speak...",
+          "2️⃣ CALL FOR HELP: Have someone call emergency services",
+          "3️⃣ STAND BEHIND: Position yourself behind the person",
+          "4️⃣ FIST PLACEMENT: Make a fist, place thumb-side against stomach (above navel, below ribs)",
+          "5️⃣ GRASP FIST: With other hand, grasp your fist",
+          "6️⃣ THRUSTS: Quick, upward thrusts into abdomen",
+          "7️⃣ REPEAT: Continue until object comes out or person becomes unconscious",
+          "8️⃣ IF UNCONSCIOUS: Begin CPR immediately"
+        ],
+        "for_infants": [
+          "1️⃣ Hold baby face down on your forearm",
+          "2️⃣ Give 5 back blows between shoulder blades",
+          "3️⃣ Turn baby over, give 5 chest thrusts",
+          "4️⃣ Repeat until object comes out"
+        ],
+        "do_not": [
+          "Don't slap on back if person is conscious",
+          "Don't perform if person can cough or speak"
+        ]
+      },
+      {
+        "id": "severe_bleeding",
+        "name": "Severe Bleeding Control",
+        "when_to_use": "Heavy bleeding that doesn't stop",
+        "steps": [
+          "1️⃣ CALL EMERGENCY: Get help immediately for severe bleeding",
+          "2️⃣ SAFETY: Wear gloves if available (or use plastic bag)",
+          "3️⃣ APPLY PRESSURE: Press firmly on wound with clean cloth",
+          "4️⃣ MAINTAIN PRESSURE: Don't lift cloth to check - add more cloth if soaked",
+          "5️⃣ ELEVATE: Raise injured area above heart if possible",
+          "6️⃣ BANDAGE: Wrap firmly with bandage once bleeding slows",
+          "7️⃣ MONITOR: Watch for signs of shock (pale, cold, rapid breathing)"
+        ],
+        "do_not": [
+          "Don't remove objects stuck in wound",
+          "Don't remove first cloth (add more on top)",
+          "Don't use tourniquet unless trained"
+        ],
+        "signs_of_shock": [
+          "Pale, cold, clammy skin",
+          "Rapid breathing",
+          "Weakness or confusion",
+          "Lay person down, elevate legs if no spinal injury"
+        ]
+      },
+      {
+        "id": "burns",
+        "name": "Burns Treatment",
+        "severity_guide": {
+          "first_degree": "Red skin, no blisters (like sunburn)",
+          "second_degree": "Red skin with blisters",
+          "third_degree": "White/black skin, may not hurt (nerve damage)"
+        },
+        "steps": [
+          "1️⃣ STOP BURNING: Remove from heat source, remove jewelry/tight items",
+          "2️⃣ COOL BURN: Run cool (not ice cold) water over burn for 10-20 minutes",
+          "3️⃣ COVER: Use clean, dry cloth or sterile bandage",
+          "4️⃣ PAIN RELIEF: Take paracetamol if needed",
+          "5️⃣ DON'T BREAK BLISTERS: Leave intact to prevent infection"
+        ],
+        "seek_immediate_care_if": [
+          "Burn is larger than 3 inches",
+          "Burn is on face, hands, feet, genitals, or joints",
+          "Third-degree burn (white/black skin)",
+          "Caused by chemicals or electricity",
+          "Person is infant or elderly"
+        ],
+        "do_not": [
+          "Don't use ice (can damage tissue)",
+          "Don't apply butter, oil, or ointments",
+          "Don't break blisters"
+        ]
+      },
+      {
+        "id": "fracture",
+        "name": "Suspected Fracture (Broken Bone)",
+        "signs": [
+          "Severe pain",
+          "Visible deformity",
+          "Swelling or bruising",
+          "Cannot move or use limb",
+          "Bone protruding through skin (call emergency immediately)"
+        ],
+        "steps": [
+          "1️⃣ DON'T MOVE: Keep person still, don't try to realign bone",
+          "2️⃣ IMMOBILIZE: Keep injured area from moving",
+          "3️⃣ ICE: Apply ice pack wrapped in cloth (20 min on, 20 min off)",
+          "4️⃣ ELEVATE: If possible, raise injured area",
+          "5️⃣ SEEK MEDICAL CARE: All suspected fractures need X-ray"
+        ],
+        "do_not": [
+          "Don't try to straighten bone",
+          "Don't move person if neck/back injury suspected",
+          "Don't give food or drink (may need surgery)"
+        ]
+      },
+      {
+        "id": "poisoning",
+        "name": "Poisoning Response",
+        "immediate_action": [
+          "1️⃣ CALL POISON CONTROL or EMERGENCY immediately",
+          "2️⃣ IDENTIFY: What was swallowed? Keep container/label",
+          "3️⃣ DON'T induce vomiting unless instructed",
+          "4️⃣ If conscious: Small sips of water only",
+          "5️⃣ If unconscious: Position on side, call emergency"
+        ],
+        "poison_types": {
+          "swallowed": "Call poison control, don't induce vomiting",
+          "inhaled": "Get to fresh air immediately, call emergency",
+          "skin_contact": "Remove clothing, rinse skin 15-20 minutes",
+          "eye_contact": "Flush with clean water for 15 minutes"
+        },
+        "prevention": [
+          "Keep medicines and chemicals locked away",
+          "Use child safety caps",
+          "Never transfer chemicals to food containers",
+          "Keep poison control number handy"
+        ]
+      }
+    ],
+    "emergency_numbers": {
+      "note": "These are examples - bot will provide country-specific numbers",
+      "international": "112 (works in many countries)",
+      "india": "108 (ambulance), 102 (emergency)",
+      "us": "911",
+      "uk": "999 or 112",
+      "australia": "000"
+    }
+  }
